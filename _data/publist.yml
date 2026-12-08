@@ -12,7 +12,7 @@
     display: "Annual Conference on Neural Information Processing Systems (NeurIPS), 2026."
   highlight: 0
   year: 2026
-  news1: <a href="https://neurips.cc/virtual/2026/loc/sydney/poster/149615" target="_blank">PDF</a> <a href="https://github.com/steve30572/adj2img_NeurIPS2026" target="_blank">Code</a>
+  news1: <a href="https://openreview.net/attachment?id=omQbj7k7El&name=pdf" target="_blank">PDF</a> <a href="https://github.com/steve30572/adj2img_NeurIPS2026" target="_blank">Code</a>
   
 - title: "SALUTE: Benchmarking and Adapting LLMs for the Defense Domain"
   authors: Hyeongcheol Park, Sumin In, Suyeon Myeong, <b>Hogun Park</b>, Sangmin Kim, Moonhyun Lee, Daekyeong Park, Sangpil Kim

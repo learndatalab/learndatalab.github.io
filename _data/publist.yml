@@ -1,3 +1,27 @@
+- title: "Rethinking Spatial Alignment in UDA for Wearable Multivariate Time Series: A Diagnostic Analysis and a Simple Remedy"
+  authors: Jaehyun Bae, Heesoo Jung, Hankook Lee, <b>Hogun Park<span>*</span></b>
+  link:
+    display: "International Conference on Learning Representations (ICLR), 2027."
+  highlight: 0
+  year: 2027
+  news1: <a href="https://openreview.net/pdf?id=hNnDfhjmQx" target="_blank">PDF</a>
+
+- title: "Steering Circuit-Level Activations for Personalized Knowledge Injection"
+  authors: Jeonghoon Kim, Heesoo Jung, Chanyong Kim, <b>Hogun Park<span>*</span></b>
+  link:
+    display: "International Conference on Learning Representations (ICLR), 2027."
+  highlight: 0
+  year: 2027
+  news1: <a href="https://openreview.net/pdf?id=Slv0AxrpTv" target="_blank">PDF</a>
+  
+- title: "VGenST-Bench: A Benchmark for Spatio-Temporal Reasoning via Active Video Synthesis"
+  authors: Jinho Park, Youbin Kim, <b>Hogun Park</b>, Eunbyung Park<span>*</span>
+  link:
+    display: "International Conference on Learning Representations (ICLR), 2027."
+  highlight: 0
+  year: 2027
+  news1: <a href="https://openreview.net/pdf?id=6esPh0zPcM" target="_blank">PDF</a>
+
 - title: "Temporal Event-Relation Modeling for Enhancing Multi-event Video Question Answering"
   authors: Yunjeong Im+, Jimyeong Han+, Sangpil Kim<span>&#42;</span>, <b>Hogun Park<span>&#42;</span></b>
   link:
